@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  @font-face {
+    font-family: 'Microgramma';
+    src: url('/fonts/Microgramma.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'SF_automaton';
+    src: url('/fonts/SF Automaton.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  @font-face {
+      font-family: 'Bebas Neue';
+      src: url('/fonts/BebasNeue-Regular.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+  }
+
+  @font-face {
+      font-family: 'Avernir';
+      src: url('/fonts/Avernir.otf') format('opentype');
+      font-weight: normal;
+      font-style: normal;
+  }
+
+  @font-face {
+      font-family: 'omarac';
+      src: url('/fonts/omarac.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+  }
+
+  @font-face {
+      font-family: 'Prototype';
+      src: url('/fonts/Prototype.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+  }
+
+  @font-face {
+      font-family: 'Squareo';
+      src: url('/fonts/Squareo.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+  }
+  @font-face {
+      font-family: 'GrandSportCondensed';
+      src: url('/fonts/GrandSportCondensed.otf') format('opentype');
+      font-weight: normal;
+      font-style: normal;
+  }
+}
+
+
+@theme {
+    --font-Eurostile: 'Microgramma';
+    --font-SF_automaton: 'SF_automaton';
+    --font-bebas-neue: 'Bebas Neue';
+    --font-omarac: 'omarac';
+    --font-Prototype: 'Prototype';
+    --font-Squareo: 'Squareo';
+    --font-Avernir: 'Avernir';
+    --font-GrandSportCondensed: 'GrandSportCondensed';
+}
