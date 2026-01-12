@@ -24,7 +24,7 @@ export default [
     manufacturer: "Chevrolet",
     manufacturerFont: "font-Prototype",
     description: "The Camaro ZL1 is the ultimate American muscle car, packing a supercharged 6.2L V8 producing 650hp. With magnetic ride control, Brembo brakes, and aggressive aerodynamics, it delivers supercar performance with 0-60 in 3.5 seconds. Its menacing styling and track-ready engineering make it the pinnacle of modern muscle—raw power meets sophisticated handling.",
-    videoSrc: "/assets/Camaro.webm"
+    videoSrc: "/assets/Camaro.mp4"
     },
     {
     id: 4,
